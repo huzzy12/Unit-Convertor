@@ -1,0 +1,28 @@
+# Python virtual environment
+venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+temp_auto_push.bat
+
+# IDE specific files
+.idea/
+*.swp
+*.swo
+
+# Environment variables
+
+# Local development settings
+*.log
+.DS_Store.gitignore
+branch_structure.json
+temp_interactive_push.bat
+config.bat
+node_modules
